@@ -1,7 +1,5 @@
 class_name CardAmount extends Node2D
 
-signal changeCardAmount(card:Dictionary);
-
 @export var Card:PackedScene;
 @export var CardBack:CompressedTexture2D;
 @export var spacing:float = 1.3;
@@ -20,9 +18,9 @@ func startDeck() -> void:
 	createDeck();
 	drawnCards = len(cards);
 	totalCards.add_theme_font_size_override("normal_font_size", 10);
-	totalCards.position = Vector2(-115, 35);
+	totalCards.position = Vector2(-120, 25);
 	totalCards.modulate = Color.WHITE;
-	totalCards.text = str(drawnCards) + "/" + str(len(cards));
+	updateTotalCards();
 	renderDeck();
 
 func createDeck() -> Array[Dictionary]:
@@ -40,9 +38,7 @@ func createDeck() -> Array[Dictionary]:
 func renderDeck() -> void:
 	for i in range(cards.size()):
 		var cardDictionary = cards[i];
-		var newCard = instantiateCard(cardDictionary);
-
-		newCard.position.y = -(i * abs(spacing));
+		instantiateCard(cardDictionary);
 
 func instantiateCard(cardDictionary: Dictionary) -> Node:
 		var newCard: Node = Card.instantiate();
@@ -53,14 +49,16 @@ func instantiateCard(cardDictionary: Dictionary) -> Node:
 		cardSprite.texture = CardBack;
 
 		cardStack.add_child(newCard);
-		cardStack.move_child(newCard, 0);
 		return newCard;
 
 func addCardToStack(card: Dictionary) -> void:
 	cards.append(card);
+	drawnCards = len(cards);
 	instantiateCard(card);
-	changeCardAmount.emit();
+	updateTotalCards();
 
-func removeCardFromStack(card: Dictionary) -> void:
-	cards.erase(card);
-	changeCardAmount.emit();
+func updateTotalCards() -> void:
+	totalCards.text = str(drawnCards) + "/" + str(len(cards));
+	
+#func removeCardFromStack(card: Dictionary) -> void:
+#	cards.erase(card);

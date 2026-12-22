@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://b0bgyiqgllwr2"]
+
+[ext_resource type="Texture2D" uid="uid://hcia2e8lwbmx" path="res://assets/UI/buttons/hitButton/hit_01.png" id="1_dqhxx"]
+[ext_resource type="Texture2D" uid="uid://ck6mdnf0vidjc" path="res://assets/UI/buttons/hitButton/hit_03.png" id="2_qac57"]
+[ext_resource type="Script" uid="uid://b06ud3g0rqhjk" path="res://scripts/texture_hit_button.gd" id="3_qac57"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hak4e"]
+load_path = "res://.godot/imported/hit_04.png-95c151e9803e78c20a1026a935038a7b.ctex"
+
+[node name="HitButton" type="Control" unique_id=1025593252]
+custom_minimum_size = Vector2(60, 35)
+custom_maximum_size = Vector2(60, 35)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -17.5
+offset_right = 30.0
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureHitButton" type="TextureButton" parent="." unique_id=1246061479 node_paths=PackedStringArray("textButton")]
+layout_mode = 1
+offset_right = 80.0
+offset_bottom = 35.0
+action_mode = 0
+texture_normal = SubResource("CompressedTexture2D_hak4e")
+texture_pressed = ExtResource("1_dqhxx")
+texture_hover = ExtResource("2_qac57")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("3_qac57")
+textButton = NodePath("TextHitButton")
+
+[node name="TextHitButton" type="Label" parent="TextureHitButton" unique_id=2142774149]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -11.5
+offset_right = 30.0
+offset_bottom = 8.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.33333334, 0.09019608, 0.06666667, 1)
+text = "HIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+metadata/_edit_use_anchors_ = true
