@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://byjo8yyiff2o5"]
+
+[ext_resource type="Script" uid="uid://lsuaw3fhtadx" path="res://scripts/card_description_component.gd" id="1_d81rb"]
+
+[node name="Card" type="Node2D" unique_id=1829988761]
+
+[node name="Card" type="Sprite2D" parent="." unique_id=1943264176]
+
+[node name="CardDescriptionComponent" type="Node" parent="." unique_id=1156693799]
+script = ExtResource("1_d81rb")

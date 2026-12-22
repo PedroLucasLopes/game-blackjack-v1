@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d1c4fi1w27naa"]
+
+[ext_resource type="Shader" uid="uid://bd04odici83av" path="res://shaders/crt_shader.gdshader" id="1_7ixeg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pu3yx"]
+shader = ExtResource("1_7ixeg")
+
+[sub_resource type="QuadMesh" id="QuadMesh_7ykc4"]
+size = Vector2(1080, 720)
+center_offset = Vector3(540, 360, 0)
+
+[node name="CRTShader" type="CanvasLayer" unique_id=675042114]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1304770724]
+material = SubResource("ShaderMaterial_pu3yx")
+mesh = SubResource("QuadMesh_7ykc4")

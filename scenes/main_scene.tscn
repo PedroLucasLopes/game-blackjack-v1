@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dtf3tvh8i3h5e"]
+
+[ext_resource type="PackedScene" uid="uid://di1qqhxjuf6e" path="res://scenes/background.tscn" id="1_w2twt"]
+[ext_resource type="PackedScene" uid="uid://d1c4fi1w27naa" path="res://scenes/crt_shader.tscn" id="2_pw63i"]
+[ext_resource type="PackedScene" uid="uid://hxbnj5t1wako" path="res://scenes/card_amount.tscn" id="3_7ykc4"]
+[ext_resource type="PackedScene" uid="uid://2nyhmbpcyijh" path="res://scenes/hit_button.tscn" id="4_pu3yx"]
+
+[node name="MainScene" type="Node2D" unique_id=1035821478]
+
+[node name="Parallax" parent="." unique_id=207023988 instance=ExtResource("1_w2twt")]
+
+[node name="CardAmount" parent="." unique_id=399883114 instance=ExtResource("3_7ykc4")]
+position = Vector2(390, 80)
+
+[node name="CRTShader" parent="." unique_id=675042114 instance=ExtResource("2_pw63i")]
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1917870744]
+offset_top = 146.0
+offset_right = 446.0
+offset_bottom = 281.0
+
+[node name="HitButton2" parent="GridContainer" unique_id=1697646438 instance=ExtResource("4_pu3yx")]
+position = Vector2(216, 89)
+
+[node name="HitButton" parent="GridContainer" unique_id=533643268 instance=ExtResource("4_pu3yx")]
+position = Vector2(119, 89)

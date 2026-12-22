@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://di1qqhxjuf6e"]
+
+[ext_resource type="Texture2D" uid="uid://b4hv3x7xo4s23" path="res://assets/background/background.png" id="1_oabld"]
+
+[node name="Parallax" type="Parallax2D" unique_id=207023988]
+scale = Vector2(1.3, 1.3)
+repeat_size = Vector2(1056, 704)
+autoscroll = Vector2(15, 10)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1691638706]
+texture = ExtResource("1_oabld")
+centered = false
