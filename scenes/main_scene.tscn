@@ -1,26 +1,26 @@
 [gd_scene format=3 uid="uid://dtf3tvh8i3h5e"]
 
+[ext_resource type="Script" uid="uid://bntfu4r6rajai" path="res://scripts/main_scene.gd" id="1_rt2n2"]
 [ext_resource type="PackedScene" uid="uid://di1qqhxjuf6e" path="res://scenes/background.tscn" id="1_w2twt"]
 [ext_resource type="PackedScene" uid="uid://d1c4fi1w27naa" path="res://scenes/crt_shader.tscn" id="2_pw63i"]
-[ext_resource type="Script" uid="uid://cdus74mdyrsu3" path="res://scripts/signal_broker.gd" id="2_rt2n2"]
 [ext_resource type="PackedScene" uid="uid://hxbnj5t1wako" path="res://scenes/card_amount.tscn" id="3_7ykc4"]
 [ext_resource type="PackedScene" uid="uid://cdycybree7uvm" path="res://scenes/UI/enemy_panel.tscn" id="3_gubc5"]
 [ext_resource type="PackedScene" uid="uid://cl1bflqcnucdm" path="res://scenes/UI/grid_bottom.tscn" id="4_pu3yx"]
 
 [node name="MainScene" type="Node2D" unique_id=1035821478]
+script = ExtResource("1_rt2n2")
 
 [node name="Parallax" parent="." unique_id=207023988 instance=ExtResource("1_w2twt")]
 
-[node name="SignalBroker" type="Node2D" parent="." unique_id=2017530368]
-script = ExtResource("2_rt2n2")
+[node name="CardAmount" parent="." unique_id=399883114 instance=ExtResource("3_7ykc4")]
+position = Vector2(440, 50)
 
-[node name="CardAmount" parent="SignalBroker" unique_id=399883114 instance=ExtResource("3_7ykc4")]
-position = Vector2(390, 40)
-
-[node name="GridButtonControl" parent="SignalBroker" unique_id=1110920659 instance=ExtResource("4_pu3yx")]
-offset_top = 240.0
-offset_right = 426.0
-offset_bottom = 290.0
+[node name="GridButtonControl" parent="." unique_id=1110920659 instance=ExtResource("4_pu3yx")]
+custom_minimum_size = Vector2(480, 50)
+custom_maximum_size = Vector2(480, 50)
+offset_top = 270.0
+offset_right = 480.0
+offset_bottom = 320.0
 
 [node name="EnemyPanel" parent="." unique_id=1895059301 instance=ExtResource("3_gubc5")]
 offset_left = 5.0

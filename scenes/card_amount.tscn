@@ -1,15 +1,13 @@
 [gd_scene format=3 uid="uid://hxbnj5t1wako"]
 
 [ext_resource type="Script" uid="uid://kp5va8chm6rq" path="res://scripts/card_amount.gd" id="1_ih3hv"]
-[ext_resource type="PackedScene" uid="uid://byjo8yyiff2o5" path="res://scenes/card.tscn" id="2_o2di2"]
 [ext_resource type="Texture2D" uid="uid://bich0wau7vbrq" path="res://assets/cards/card_pngs/card_backs/card_back.png" id="3_bqst3"]
 
 [node name="CardAmount" type="Node2D" unique_id=399883114]
 script = ExtResource("1_ih3hv")
-Card = ExtResource("2_o2di2")
-CardBack = ExtResource("3_bqst3")
 
-[node name="CardStack" type="Node2D" parent="." unique_id=1890091529]
+[node name="CardStack" type="Sprite2D" parent="." unique_id=771998685]
+texture = ExtResource("3_bqst3")
 
 [node name="TotalCards" type="RichTextLabel" parent="." unique_id=818224368]
 z_index = 10

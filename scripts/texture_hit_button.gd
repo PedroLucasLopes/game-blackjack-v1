@@ -1,7 +1,5 @@
 extends TextureButton
 
-signal addCardToStack(card: Dictionary);
-
 @export var textButton:Label;
 
 @export var offsetButtonHover:Vector2 = Vector2(0, -1);
@@ -39,11 +37,10 @@ func _on_mouse_up() -> void:
 		textButton.position = startPos - offsetButtonHover;
 	else:
 		textButton.position = startPos;
-		
+
 func _on_mouse_pressed() -> void:
-	var cardData: Dictionary = {
-		"suit": GlobalTypes.Suit.DIAMONDS,
-		"rank": GlobalTypes.Rank.THREE
-	}
-	
-	addCardToStack.emit(cardData);
+	#var cardData: Dictionary = {
+	#	"suit": GlobalTypes.Suit.DIAMONDS,
+	#	"rank": GlobalTypes.Rank.THREE
+	#}
+	pass;
