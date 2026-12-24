@@ -16,24 +16,24 @@ func reset() -> void:
 	changed.emit();
 	
 func peek() -> CardData:
-	return null if _cards.is_empty() else _cards.back();
+	return null if _cards.is_empty() else _cards.front();
 	
 func draw() -> CardData:
 	if _cards.is_empty():
 		return null;
-	var card: CardData = _cards.pop_back();
+	var card: CardData = _cards.pop_front();
 	_drawn.append(card);
 	changed.emit();
 	return card;
 
 func addToTop(card: CardData) -> void:
 	_drawn.erase(card);
-	_cards.append(card);
+	_cards.insert(0, card);
 	changed.emit();
 
 func addToBottom(card: CardData) -> void:
 	_drawn.erase(card);
-	_cards.insert(0, card);
+	_cards.append(card);
 	changed.emit();
 
 func shuffle() -> void:

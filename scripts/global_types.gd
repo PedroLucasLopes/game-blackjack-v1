@@ -22,3 +22,19 @@ enum Rank {
 	QUEEN = 12,
 	KING = 13
 }
+
+enum State {
+	IDLE,
+	DEALING,
+	PLAYER_TURN,
+	DEALER_TURN,
+	ROUND_END
+}
+
+enum Result {
+	PLAYER_WIN,
+	DEALER_WIN,
+	PUSH
+}
+
+const CARD_SIZE = Vector2(48, 64);

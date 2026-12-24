@@ -6,28 +6,80 @@
 [ext_resource type="PackedScene" uid="uid://hxbnj5t1wako" path="res://scenes/card_amount.tscn" id="3_7ykc4"]
 [ext_resource type="PackedScene" uid="uid://cdycybree7uvm" path="res://scenes/UI/enemy_panel.tscn" id="3_gubc5"]
 [ext_resource type="PackedScene" uid="uid://cl1bflqcnucdm" path="res://scenes/UI/grid_bottom.tscn" id="4_pu3yx"]
+[ext_resource type="PackedScene" uid="uid://d01si4muif2i7" path="res://scenes/hand_zone.tscn" id="5_c16ls"]
+[ext_resource type="PackedScene" uid="uid://byjo8yyiff2o5" path="res://scenes/card.tscn" id="6_18nlu"]
+[ext_resource type="Script" uid="uid://djdsuquho6pp0" path="res://scenes/round_controller.gd" id="9_c1pb6"]
 
-[node name="MainScene" type="Node2D" unique_id=1035821478]
+[node name="MainScene" type="Control" unique_id=1067772259]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 script = ExtResource("1_rt2n2")
+metadata/_edit_use_anchors_ = true
 
 [node name="Parallax" parent="." unique_id=207023988 instance=ExtResource("1_w2twt")]
 
-[node name="CardAmount" parent="." unique_id=399883114 instance=ExtResource("3_7ykc4")]
-position = Vector2(440, 50)
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1829531728]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
 
-[node name="GridButtonControl" parent="." unique_id=1110920659 instance=ExtResource("4_pu3yx")]
-custom_minimum_size = Vector2(480, 50)
-custom_maximum_size = Vector2(480, 50)
-offset_top = 270.0
-offset_right = 480.0
-offset_bottom = 320.0
+[node name="VInterfaceContainer" type="VBoxContainer" parent="MarginContainer" unique_id=680424415]
+propagate_maximum_size = false
+layout_mode = 2
+alignment = 1
 
-[node name="EnemyPanel" parent="." unique_id=1895059301 instance=ExtResource("3_gubc5")]
-offset_left = 5.0
-offset_top = 5.0
-offset_right = 125.0
-offset_bottom = 145.0
-size_flags_horizontal = 0
-size_flags_vertical = 4
+[node name="HInterfaceContainer" type="HBoxContainer" parent="MarginContainer/VInterfaceContainer" unique_id=1310524116]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CardAmount" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer" unique_id=399883114 instance=ExtResource("3_7ykc4")]
+position = Vector2(440, 40)
+
+[node name="DealerPanel" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer" unique_id=1895059301 instance=ExtResource("3_gubc5")]
+custom_minimum_size = Vector2(120, 140)
+custom_maximum_size = Vector2(120, 140)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="MarginHandContainer" type="MarginContainer" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer" unique_id=185105499]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 100
+
+[node name="VHandContainer" type="VBoxContainer" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer/MarginHandContainer" unique_id=1635393703]
+layout_mode = 2
+
+[node name="DealerHand" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer/MarginHandContainer/VHandContainer" unique_id=1116857745 instance=ExtResource("5_c16ls")]
+layout_mode = 2
+size_flags_vertical = 3
+card = ExtResource("6_18nlu")
+
+[node name="Center" type="Control" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer/MarginHandContainer/VHandContainer" unique_id=2118486609]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlayerHandZone" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer/MarginHandContainer/VHandContainer" unique_id=1429057755 instance=ExtResource("5_c16ls")]
+layout_mode = 2
+size_flags_vertical = 3
+card = ExtResource("6_18nlu")
+
+[node name="GridButtonControl" parent="MarginContainer/VInterfaceContainer" unique_id=1110920659 instance=ExtResource("4_pu3yx")]
+layout_mode = 2
+size_flags_vertical = 8
 
 [node name="CRTShader" parent="." unique_id=675042114 instance=ExtResource("2_pw63i")]
+
+[node name="RoundController" type="Node" parent="." unique_id=228371726]
+script = ExtResource("9_c1pb6")

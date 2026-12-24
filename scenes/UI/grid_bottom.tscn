@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cl1bflqcnucdm"]
 
+[ext_resource type="Script" uid="uid://3jquytswsw15" path="res://scripts/button_grid.gd" id="1_6shq4"]
 [ext_resource type="PackedScene" uid="uid://b0bgyiqgllwr2" path="res://scenes/UI/hit_button.tscn" id="1_aovcn"]
 [ext_resource type="PackedScene" uid="uid://bct6qrpoqlhei" path="res://scenes/UI/pass_button.tscn" id="2_utoer"]
 
@@ -14,6 +15,7 @@ anchor_bottom = 1.0
 offset_top = -50.0
 grow_horizontal = 2
 grow_vertical = 0
+script = ExtResource("1_6shq4")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=524808895]
 custom_minimum_size = Vector2(480, 50)

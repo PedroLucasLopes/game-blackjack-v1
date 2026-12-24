@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bu4u8ar0l307k" path="res://assets/background/headerEnemyPanel.png" id="1_02yfo"]
 [ext_resource type="Texture2D" uid="uid://dg4c4i44qej2w" path="res://assets/background/enemyPanel.png" id="1_yjuxl"]
 
-[node name="EnemyPanel" type="Control" unique_id=1895059301]
+[node name="DealerPanel" type="Control" unique_id=1895059301]
 layout_mode = 3
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -26,7 +26,7 @@ custom_maximum_size = Vector2(-1, 30)
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EnemyTitle" type="Label" parent="GridContainer/HeaderContainer" unique_id=580583526]
+[node name="DealerTitle" type="Label" parent="GridContainer/HeaderContainer" unique_id=580583526]
 z_index = 10
 layout_mode = 1
 anchors_preset = 10

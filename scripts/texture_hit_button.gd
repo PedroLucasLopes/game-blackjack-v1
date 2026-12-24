@@ -17,7 +17,6 @@ func _ready() -> void:
 		mouse_exited.connect(_on_mouse_exit);
 		button_down.connect(_on_mouse_down);
 		button_up.connect(_on_mouse_up);
-		pressed.connect(_on_mouse_pressed);
 
 func _on_mouse_enter() -> void:
 	mouseHover = true;
@@ -37,10 +36,3 @@ func _on_mouse_up() -> void:
 		textButton.position = startPos - offsetButtonHover;
 	else:
 		textButton.position = startPos;
-
-func _on_mouse_pressed() -> void:
-	#var cardData: Dictionary = {
-	#	"suit": GlobalTypes.Suit.DIAMONDS,
-	#	"rank": GlobalTypes.Rank.THREE
-	#}
-	pass;
