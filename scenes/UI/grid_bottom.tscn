@@ -48,7 +48,7 @@ size_flags_vertical = 4
 offset_transform_position = Vector2(-65, -20)
 offset_transform_visual_only = false
 
-[node name="PassButton" parent="CenterContainer/GridContainer" unique_id=521464210 instance=ExtResource("2_utoer")]
+[node name="StandButton" parent="CenterContainer/GridContainer" unique_id=521464210 instance=ExtResource("2_utoer")]
 custom_minimum_size = Vector2(80, 35)
 custom_maximum_size = Vector2(80, 35)
 layout_mode = 2

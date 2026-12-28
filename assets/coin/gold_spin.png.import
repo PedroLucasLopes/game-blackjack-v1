@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8eqes6r1wal6"
-valid=false
+uid="uid://bgb8btqati8nw"
+path="res://.godot/imported/gold_spin.png-d0fab8f5321f83ffbd2a139d64fdcdfa.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://cards/__MACOSX/card_pngs/card_faces/._king_of_diamonds.png"
+source_file="res://assets/coin/gold_spin.png"
+dest_files=["res://.godot/imported/gold_spin.png-d0fab8f5321f83ffbd2a139d64fdcdfa.ctex"]
 
 [params]
 

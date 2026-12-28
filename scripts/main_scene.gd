@@ -16,7 +16,7 @@ func _ready() -> void:
 	roundController.stateChanged.connect(_onStateChanged);
 	roundController.roundEnded.connect(_onRoundEnded);
 	gridButtonControl.hitRequested.connect(roundController.hit);
-	gridButtonControl.passRequested.connect(roundController.stand);
+	gridButtonControl.standRequested.connect(roundController.stand);
 	
 	await get_tree().process_frame;
 	roundController.startRound();

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b13dl6toojmt0"
-valid=false
+uid="uid://dtnd2wb6r1jds"
+path="res://.godot/imported/bodyDealPanel.png-32caf609b3057b6a9dbf1571c4846df4.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://cards/__MACOSX/card_pngs/card_faces/._3_of_hearts.png"
+source_file="res://assets/background/bodyDealPanel.png"
+dest_files=["res://.godot/imported/bodyDealPanel.png-32caf609b3057b6a9dbf1571c4846df4.ctex"]
 
 [params]
 

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ck6mdnf0vidjc" path="res://assets/UI/buttons/hitButton/hit_03.png" id="3_ftbv2"]
 [ext_resource type="Script" uid="uid://b06ud3g0rqhjk" path="res://scripts/texture_hit_button.gd" id="4_0to4e"]
 
-[node name="PassButton" type="Control" unique_id=521464210]
+[node name="StandButton" type="Control" unique_id=521464210]
 custom_minimum_size = Vector2(60, 35)
 custom_maximum_size = Vector2(60, 35)
 layout_mode = 3
@@ -22,7 +22,7 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 4
 
-[node name="TexturePassButton" type="TextureButton" parent="." unique_id=746348266 node_paths=PackedStringArray("textButton")]
+[node name="TextureStandButton" type="TextureButton" parent="." unique_id=746348266 node_paths=PackedStringArray("textButton")]
 custom_minimum_size = Vector2(80, 35)
 custom_maximum_size = Vector2(80, 35)
 layout_mode = 1
@@ -43,9 +43,9 @@ texture_hover = ExtResource("3_ftbv2")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("4_0to4e")
-textButton = NodePath("TextPassButton")
+textButton = NodePath("TextStandButton")
 
-[node name="TextPassButton" type="Label" parent="TexturePassButton" unique_id=2000770633]
+[node name="TextStandButton" type="Label" parent="TextureStandButton" unique_id=2000770633]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -59,7 +59,7 @@ offset_bottom = 12.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.33333334, 0.09019608, 0.06666667, 1)
-text = "PASS"
+text = "STAND"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true

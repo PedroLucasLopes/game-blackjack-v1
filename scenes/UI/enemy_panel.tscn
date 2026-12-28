@@ -1,32 +1,45 @@
 [gd_scene format=3 uid="uid://cdycybree7uvm"]
 
 [ext_resource type="Texture2D" uid="uid://bu4u8ar0l307k" path="res://assets/background/headerEnemyPanel.png" id="1_02yfo"]
-[ext_resource type="Texture2D" uid="uid://dg4c4i44qej2w" path="res://assets/background/enemyPanel.png" id="1_yjuxl"]
+[ext_resource type="PackedScene" uid="uid://c1jun7jxwvg3w" path="res://scenes/deal_column.tscn" id="2_hnc0b"]
 
 [node name="DealerPanel" type="Control" unique_id=1895059301]
 layout_mode = 3
-anchors_preset = 9
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_top = 65.0
-offset_right = 120.0
-offset_bottom = -65.0
+offset_left = -60.0
+offset_right = 60.0
+grow_horizontal = 2
 grow_vertical = 2
+pivot_offset = Vector2(60, 135)
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=745253130]
+z_index = -999
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = -6.0
 grow_horizontal = 2
 grow_vertical = 2
+metadata/_edit_use_anchors_ = true
 
-[node name="HeaderContainer" type="Control" parent="GridContainer" unique_id=108608497]
+[node name="VBoxContainer" type="VBoxContainer" parent="GridContainer" unique_id=1638401120]
+z_index = 999
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HeaderContainer" type="Control" parent="GridContainer/VBoxContainer" unique_id=108608497]
 custom_minimum_size = Vector2(0, 30)
 custom_maximum_size = Vector2(-1, 30)
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 2
 
-[node name="DealerTitle" type="Label" parent="GridContainer/HeaderContainer" unique_id=580583526]
+[node name="DealerTitle" type="Label" parent="GridContainer/VBoxContainer/HeaderContainer" unique_id=580583526]
 z_index = 10
 layout_mode = 1
 anchors_preset = 10
@@ -38,7 +51,7 @@ text = "Example"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TextureTitle" type="TextureRect" parent="GridContainer/HeaderContainer" unique_id=1515529257]
+[node name="TextureTitle" type="TextureRect" parent="GridContainer/VBoxContainer/HeaderContainer" unique_id=1515529257]
 z_index = 8
 custom_maximum_size = Vector2(120, 30)
 layout_mode = 1
@@ -51,13 +64,18 @@ grow_vertical = 2
 texture = ExtResource("1_02yfo")
 expand_mode = 3
 
-[node name="Background" type="TextureRect" parent="." unique_id=420766906]
-propagate_maximum_size = true
+[node name="DealColumn" parent="GridContainer/VBoxContainer" unique_id=1822451169 instance=ExtResource("2_hnc0b")]
+z_index = 999
+custom_minimum_size = Vector2(0, 20)
+custom_maximum_size = Vector2(110, -1)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1066725149]
+custom_minimum_size = Vector2(120, 200)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_yjuxl")
-expand_mode = 5
+color = Color(0.04959528, 0.05397685, 0.19671077, 0.38039216)
