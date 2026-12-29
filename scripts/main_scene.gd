@@ -11,13 +11,13 @@ var deck := Deck.new()
 func _ready() -> void:
 	deck.reset();
 	cardAmount.setup(deck);
-	
+
 	roundController.setup(deck, cardAmount, playerHandZone, dealerHandZone);
 	roundController.stateChanged.connect(_onStateChanged);
 	roundController.roundEnded.connect(_onRoundEnded);
 	gridButtonControl.hitRequested.connect(roundController.hit);
 	gridButtonControl.standRequested.connect(roundController.stand);
-	
+
 	await get_tree().process_frame;
 	roundController.startRound();
 

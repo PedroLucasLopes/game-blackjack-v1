@@ -1,128 +1,110 @@
 [gd_scene format=3 uid="uid://c1jun7jxwvg3w"]
 
-[ext_resource type="Texture2D" uid="uid://bgb8btqati8nw" path="res://assets/coin/gold_spin.png" id="1_qnhsy"]
-[ext_resource type="Texture2D" uid="uid://dtnd2wb6r1jds" path="res://assets/background/bodyDealPanel.png" id="2_wlidp"]
+[ext_resource type="Texture2D" uid="uid://bighqe46p2u1x" path="res://assets/chips/flying.png" id="2_wlidp"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_wlidp"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(0, 0, 20, 20)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wlidp"]
+bg_color = Color(0.16278252, 0.13458824, 0.23932904, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_top = 2.0
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_y3woa"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(20, 0, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_bm5yl"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(40, 0, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xtpe0"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(60, 0, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_isniw"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(200, 0, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vfo5u"]
-atlas = ExtResource("1_qnhsy")
-region = Rect2(220, 0, 20, 20)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_bqex6"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_wlidp")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_y3woa")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_bm5yl")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xtpe0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_isniw")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_vfo5u")
-}],
-"loop": 1,
-"name": &"Spin",
-"speed": 8.0
-}]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qnhsy"]
+content_margin_bottom = 2.0
+bg_color = Color(1, 1, 1, 0.9764706)
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
 
 [node name="DealColumn" type="Control" unique_id=1822451169]
 layout_mode = 3
-anchors_preset = 14
-anchor_top = 0.5
+anchors_preset = 15
 anchor_right = 1.0
-anchor_bottom = 0.5
-offset_top = -135.0
-offset_right = -380.0
-offset_bottom = -115.0
+anchor_bottom = 1.0
+offset_right = -370.0
+offset_bottom = -220.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(40, 10)
+pivot_offset = Vector2(55, 25)
 size_flags_vertical = 4
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=937520549]
-propagate_maximum_size = false
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=862335570]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_top = -10.0
-offset_bottom = 10.0
+offset_top = -25.0
+offset_bottom = 25.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(40, 10)
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_wlidp")
 
-[node name="CoinSpin" type="AnimatedSprite2D" parent="HBoxContainer" unique_id=1697153592]
-position = Vector2(10, 10)
-sprite_frames = SubResource("SpriteFrames_bqex6")
-animation = &"Spin"
-autoplay = "Spin"
-frame_progress = 0.9228545
-
-[node name="RequestContainer" type="Control" parent="HBoxContainer" unique_id=1382846486]
-custom_minimum_size = Vector2(80, 20)
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=496282581]
 layout_mode = 2
-size_flags_horizontal = 10
+size_flags_horizontal = 3
 size_flags_vertical = 4
 
-[node name="Board" type="TextureRect" parent="HBoxContainer/RequestContainer" unique_id=1702343454]
-custom_maximum_size = Vector2(-1, 20)
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -40.0
-offset_top = -10.0
-offset_right = 40.0
-offset_bottom = 10.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(30, 10)
-texture = ExtResource("2_wlidp")
-expand_mode = 2
+[node name="DealHeader" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=608362369]
+custom_minimum_size = Vector2(0, 12)
+custom_maximum_size = Vector2(-1, 12)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 12
+theme_override_font_sizes/bold_font_size = 12
+theme_override_font_sizes/bold_italics_font_size = 12
+theme_override_font_sizes/italics_font_size = 12
+theme_override_font_sizes/mono_font_size = 12
+text = "DEAL"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="DealText" type="RichTextLabel" parent="HBoxContainer/RequestContainer/Board" unique_id=1401473122]
-layout_mode = 1
-anchors_preset = 14
-anchor_top = 0.5
-anchor_right = 1.0
-anchor_bottom = 0.5
-offset_top = -8.0
-offset_bottom = 6.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=1457767272]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qnhsy")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PanelContainer" unique_id=1476293034]
+layout_mode = 2
+
+[node name="DealBody" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1997692113]
+custom_minimum_size = Vector2(65, 0)
+custom_maximum_size = Vector2(65, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/DealBody" unique_id=1789971303]
+custom_minimum_size = Vector2(15, 15)
+custom_maximum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_wlidp")
+stretch_mode = 5
+
+[node name="DealText" type="RichTextLabel" parent="PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/DealBody" unique_id=1401473122]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_colors/default_color = Color(0.21960784, 0.12941177, 0.34117648, 1)
+theme_override_font_sizes/normal_font_size = 25
 text = "300
 "
 fit_content = true
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="DealTypeFooter" type="RichTextLabel" parent="PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1235388260]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_colors/default_color = Color(0.21960784, 0.12941177, 0.34117648, 1)
+theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/bold_font_size = 8
+theme_override_font_sizes/bold_italics_font_size = 8
+theme_override_font_sizes/italics_font_size = 8
+theme_override_font_sizes/mono_font_size = 8
+text = "TYPE: 2/1"
+fit_content = true
+horizontal_alignment = 1
