@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cdycybree7uvm"]
 
-[ext_resource type="PackedScene" uid="uid://c1jun7jxwvg3w" path="res://scenes/deal_column.tscn" id="2_hnc0b"]
-[ext_resource type="Texture2D" uid="uid://d045oayp85tvg" path="res://assets/background/blueBodyDealPanel.png" id="3_hnc0b"]
+[ext_resource type="PackedScene" uid="uid://c1jun7jxwvg3w" path="res://scenes/deal_column.tscn" id="1_hcvdx"]
+[ext_resource type="PackedScene" uid="uid://baf2dcu2hqg7d" path="res://scenes/player_tokens_stack.tscn" id="2_ag3sn"]
+[ext_resource type="Texture2D" uid="uid://d045oayp85tvg" path="res://assets/background/blueBodyDealPanel.png" id="3_pu1bh"]
 
 [node name="DealerPanel" type="Control" unique_id=1895059301]
 layout_mode = 3
@@ -71,11 +72,18 @@ text = "Example"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="DealColumn" parent="GridContainer/VBoxContainer" unique_id=1822451169 instance=ExtResource("2_hnc0b")]
+[node name="DealColumn" parent="GridContainer/VBoxContainer" unique_id=1822451169 instance=ExtResource("1_hcvdx")]
 z_index = 999
 custom_minimum_size = Vector2(0, 50)
 custom_maximum_size = Vector2(110, -1)
 layout_mode = 2
+
+[node name="PlayerTokensStack" parent="GridContainer/VBoxContainer" unique_id=1214196255 instance=ExtResource("2_ag3sn")]
+z_index = 2
+custom_minimum_size = Vector2(105, 60)
+custom_maximum_size = Vector2(105, 270)
+layout_mode = 2
+size_flags_vertical = 10
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1066725149]
 visible = false
@@ -91,8 +99,8 @@ color = Color(0.04959528, 0.05397685, 0.19671077, 0.38039216)
 [node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2023226964]
 layout_mode = 0
 offset_right = 120.0
-offset_bottom = 270.0
-texture = ExtResource("3_hnc0b")
+offset_bottom = 205.0
+texture = ExtResource("3_pu1bh")
 region_rect = Rect2(65.01978, 128.94661, 62.00437, 62.084488)
 patch_margin_left = 10
 patch_margin_top = 10

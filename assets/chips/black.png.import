@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qeifg7mafyaj"
-path="res://.godot/imported/burn.png-9c0eda6d0a2a8929d7186b9e26930e1e.ctex"
+uid="uid://ct0mck0qp1x1e"
+path="res://.godot/imported/black.png-05e4774f43b4f94830b3ae7682dc720f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/chips/burn.png"
-dest_files=["res://.godot/imported/burn.png-9c0eda6d0a2a8929d7186b9e26930e1e.ctex"]
+source_file="res://assets/chips/black.png"
+dest_files=["res://.godot/imported/black.png-05e4774f43b4f94830b3ae7682dc720f.ctex"]
 
 [params]
 

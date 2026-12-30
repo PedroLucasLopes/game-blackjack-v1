@@ -37,4 +37,15 @@ enum Result {
 	PUSH
 }
 
+enum Token {
+	WHITE = 1,
+	RED = 5,
+	BLUE = 10,
+	GREEN = 25,
+	BLACK = 100,
+	PURPLE = 500,
+	YELLOW = 1000,
+	ORANGE = 5000
+}
+
 const CARD_SIZE = Vector2(48, 64);

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://baf2dcu2hqg7d"]
+
+[ext_resource type="Script" uid="uid://kahawlfoqdvv" path="res://scripts/player_tokens_stack.gd" id="1_16ke0"]
+
+[node name="PlayerTokensStack" type="Control" unique_id=1214196255]
+layout_mode = 3
+anchor_right = 0.208
+anchor_bottom = 0.22200002
+offset_right = 0.15999603
+offset_bottom = 0.059993744
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 30)
+script = ExtResource("1_16ke0")
+tokens = 500000

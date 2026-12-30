@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c1jun7jxwvg3w"]
 
-[ext_resource type="Texture2D" uid="uid://bighqe46p2u1x" path="res://assets/chips/flying.png" id="2_wlidp"]
+[ext_resource type="Texture2D" uid="uid://bighqe46p2u1x" path="res://assets/chips/yellow.png" id="2_wlidp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wlidp"]
 bg_color = Color(0.16278252, 0.13458824, 0.23932904, 1)

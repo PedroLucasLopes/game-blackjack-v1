@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://di1qqhxjuf6e" path="res://scenes/background.tscn" id="1_w2twt"]
 [ext_resource type="PackedScene" uid="uid://d1c4fi1w27naa" path="res://scenes/crt_shader.tscn" id="2_pw63i"]
 [ext_resource type="PackedScene" uid="uid://hxbnj5t1wako" path="res://scenes/card_amount.tscn" id="3_7ykc4"]
-[ext_resource type="PackedScene" uid="uid://cdycybree7uvm" path="res://scenes/UI/enemy_panel.tscn" id="3_gubc5"]
+[ext_resource type="PackedScene" uid="uid://cdycybree7uvm" path="res://scenes/UI/deal_panel.tscn" id="3_gubc5"]
 [ext_resource type="PackedScene" uid="uid://cl1bflqcnucdm" path="res://scenes/UI/grid_bottom.tscn" id="4_pu3yx"]
 [ext_resource type="PackedScene" uid="uid://d01si4muif2i7" path="res://scenes/hand_zone.tscn" id="5_c16ls"]
 [ext_resource type="PackedScene" uid="uid://byjo8yyiff2o5" path="res://scenes/card.tscn" id="6_18nlu"]
@@ -48,7 +48,7 @@ size_flags_vertical = 3
 position = Vector2(440, 40)
 
 [node name="DealerPanel" parent="MarginContainer/VInterfaceContainer/HInterfaceContainer" unique_id=1895059301 instance=ExtResource("3_gubc5")]
-custom_minimum_size = Vector2(120, 270)
+custom_minimum_size = Vector2(120, 200)
 custom_maximum_size = Vector2(120, 200)
 layout_mode = 2
 size_flags_vertical = 0
